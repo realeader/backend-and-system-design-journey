@@ -71,5 +71,5 @@ It verifies the JWT and provides the authenticated user.
 6. What is password hashing?
 7. Sessions vs JWT?
 8. What does Depends() do?
-9. Why use Argon2id?
+9. Why use Argon2id?.
 10. What happens when an in-memory application restarts?
